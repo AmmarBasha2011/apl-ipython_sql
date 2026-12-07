@@ -1,0 +1,20 @@
+{
+  "name": "ipython_sql",
+  "package": "ipython-sql",
+  "version": "1.0.0",
+  "title": "مكتبة ipython_sql — مكتبة sql للغة APL للغة APL",
+  "description": "مكتبة sql للغة APL. كلمات عربية للغة APL تلف حزمة sql.",
+  "entry": "ipython_sql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipython-sql"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipython_sql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipython_sql"
+}
